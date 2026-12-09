@@ -2,6 +2,8 @@
 
 Penilai risiko link scam untuk konteks Indonesia: kurir palsu, undangan pernikahan berisi APK, klaim hadiah, dan link verifikasi akun bank.
 
+Demo langsung: <https://waspadalink.vercel.app>
+
 Bedanya dengan situs cek link biasa: setiap skor selalu disertai alasannya. Kamu tidak cuma dapat angka 74, tapi tahu bahwa domainnya meniru `bca`, memakai TLD `.click`, dan menyuruh login.
 
 ```
