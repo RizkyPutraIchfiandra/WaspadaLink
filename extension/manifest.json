@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "WaspadaLink",
+  "version": "1.0.0",
+  "description": "Cek risiko link scam dari tab yang sedang dibuka.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "WaspadaLink"
+  },
+  "permissions": ["activeTab", "tabs"],
+  "host_permissions": ["http://127.0.0.1:8000/*"]
+}
