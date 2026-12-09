@@ -1,4 +1,4 @@
-const API = "http://127.0.0.1:8000/scan";
+const API = "https://waspadalink.vercel.app/scan";
 
 const out = document.getElementById("out");
 const urlLine = document.getElementById("url");
@@ -58,7 +58,7 @@ async function scan() {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     render(await response.json());
   } catch (error) {
-    out.textContent = "API tidak terjangkau. Jalankan server di 127.0.0.1:8000, lalu buka ulang popup.";
+    out.textContent = "API tidak terjangkau. Periksa koneksi internet, lalu buka ulang popup.";
   }
 }
 

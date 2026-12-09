@@ -89,11 +89,10 @@ Domain yang ada di `ALLOWLIST` langsung dianggap aman, misalnya `bca.co.id`, `to
 
 ## Ekstensi Chrome
 
-1. Jalankan server di `127.0.0.1:8000`.
-2. Buka `chrome://extensions`, aktifkan **Developer mode**, klik **Load unpacked**, pilih folder `extension/`.
-3. Buka tab sembarang, klik ikon WaspadaLink.
+1. Buka `chrome://extensions`, aktifkan **Developer mode**, klik **Load unpacked**, pilih folder `extension/`.
+2. Buka tab sembarang, klik ikon WaspadaLink.
 
-Ekstensi hanya meminta izin `activeTab`, `tabs`, dan host `127.0.0.1:8000`, tanpa content script dan tanpa kode remote.
+Ekstensi memanggil API publik `https://waspadalink.vercel.app/scan`. Untuk memakai server lokal, ubah `API` di `extension/popup.js` menjadi `http://127.0.0.1:8000/scan` dan sesuaikan `host_permissions` di `extension/manifest.json`. Izin yang diminta hanya `activeTab`, `tabs`, dan host API di atas, tanpa content script dan tanpa kode remote.
 
 ## Test
 
