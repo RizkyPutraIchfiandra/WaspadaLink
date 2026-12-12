@@ -163,6 +163,34 @@ body::before {
   animation: reveal 0.7s 0.08s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
 
+.features {
+  margin: 24px 0 0;
+  max-width: 52ch;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 7px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  color: var(--muted);
+  animation: reveal 0.7s 0.14s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.features li {
+  position: relative;
+  padding-left: 18px;
+}
+
+.features li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 9px;
+  height: 1px;
+  background: var(--gold);
+}
+
 /* ---------- form ---------- */
 
 .scan {
